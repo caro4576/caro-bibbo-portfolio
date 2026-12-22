@@ -1,0 +1,75 @@
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: contain;
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+}
+
+.project-content {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.project-category {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.project-content h3 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--text-h);
+    letter-spacing: -0.03em;
+    margin: 0.6rem 0;
+}
+
+.project-content p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.project-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 1.2rem 0;
+}
+
+.project-technologies span {
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--text);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.project-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--text-h);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.project-links a:hover {
+    color: var(--accent);
+}

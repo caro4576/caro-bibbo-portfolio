@@ -58,3 +58,23 @@
 .nav-actions button:hover {
     color: var(--accent);
 }
+@media (max-width: 850px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .nav-actions {
+        gap: 1rem;
+        font-size: 0.8rem;
+    }
+}

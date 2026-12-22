@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
-import Navbar from "./components/Navbar.jsx";
 import Hero from "./components/Hero.jsx";
+import Projects from "./components/Projects.jsx";
 
 function App() {
   const [theme, setTheme] = useState(() => {
@@ -23,15 +23,12 @@ function App() {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
   }
 
-  return (
-    <>
-      <Navbar theme={theme} toggleTheme={toggleTheme} />
-
-      <main>
-        <Hero />
-      </main>
-    </>
-  );
+ return (
+   <main>
+     <Hero theme={theme} toggleTheme={toggleTheme} />
+     <Projects />
+   </main>
+ );
 }
 
 export default App;
