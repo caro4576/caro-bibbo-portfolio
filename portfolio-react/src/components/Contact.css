@@ -1,0 +1,90 @@
+.contact {
+    padding: clamp(50px, 8vw, 110px) 5%;
+    text-align: left;
+}
+
+.contact-label {
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.contact h1 {
+    font-size: clamp(42px, 7vw, 90px);
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    margin: 0 0 32px;
+}
+
+.contact h1 span {
+    display: block;
+    color: var(--accent);
+}
+
+.contact-description {
+    font-size: clamp(18px, 2vw, 24px);
+    line-height: 1.6;
+    margin-bottom: 45px;
+}
+
+.contact-email {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    color: var(--text-h);
+    font-size: clamp(16px, 2.5vw, 28px);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+    color: var(--accent);
+}
+
+.contact-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.contact-socials a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-socials a:hover {
+    color: var(--accent);
+}
+
+.contact-note {
+    color: var(--accent);
+    font-family: "Caveat", cursive;
+    font-size: clamp(25px, 4vw, 38px);
+    text-align: right;
+    margin-top: 60px;
+    transform: rotate(-4deg);
+}
+.contact-whatsapp {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: fit-content;
+    margin-top: 24px;
+    color: var(--text-h);
+    font-size: clamp(16px, 2.5vw, 28px);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-whatsapp:hover {
+    color: var(--accent);
+}

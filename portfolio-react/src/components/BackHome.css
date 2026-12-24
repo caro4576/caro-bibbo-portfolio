@@ -1,0 +1,18 @@
+.back-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px 5% 0;
+    color: var(--accent);
+    font-family: var(--mono);
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.back-home svg {
+    transition: transform 0.3s ease;
+}
+
+.back-home:hover svg {
+    transform: translateX(-6px);
+}

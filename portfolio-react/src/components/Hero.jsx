@@ -1,5 +1,14 @@
 import { motion } from "motion/react";
-import { ArrowUpRight, ArrowDown, Coffee, Moon, Sun } from "lucide-react";
+import { Link } from "react-router-dom";
+import {
+  ArrowUpRight,
+  FolderOpen,
+  UserRound,
+  GraduationCap,
+  Coffee,
+  Moon,
+  Sun,
+} from "lucide-react";
 
 import "./Hero.css";
 
@@ -53,21 +62,35 @@ function Hero({ theme, toggleTheme }) {
         <span className="doodle-text">coffee & code</span>
       </motion.div>
 
-      <div className="hero-actions">
-        <a href="#proyectos" className="circle-link">
+      <nav className="hero-actions" aria-label="Navegación principal">
+        <Link to="/proyectos" className="circle-link">
           <span className="circle-icon">
-            <ArrowDown size={26} />
+            <FolderOpen size={26} />
           </span>
           Mis proyectos
-        </a>
+        </Link>
 
-        <a href="#contacto" className="circle-link">
+        <Link to="/sobre-mi" className="circle-link">
+          <span className="circle-icon">
+            <UserRound size={26} />
+          </span>
+          Sobre mí
+        </Link>
+
+        <Link to="/formacion" className="circle-link">
+          <span className="circle-icon">
+            <GraduationCap size={26} />
+          </span>
+          Formación
+        </Link>
+
+        <Link to="/contacto" className="circle-link">
           <span className="circle-icon">
             <ArrowUpRight size={26} />
           </span>
           Hablemos
-        </a>
-      </div>
+        </Link>
+      </nav>
     </section>
   );
 }

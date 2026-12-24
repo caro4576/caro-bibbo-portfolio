@@ -1,0 +1,147 @@
+.learning {
+    padding: 5rem 3rem;
+    border-top: 1px solid var(--border);
+    text-align: left;
+}
+
+.learning h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 600;
+    letter-spacing: -0.05em;
+    margin-bottom: 3rem;
+}
+
+.learning h2 span {
+    color: var(--accent);
+    font-family: "Segoe Print", cursive;
+    display: inline-block;
+    transform: rotate(-8deg);
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+}
+
+/* Historial de formación */
+
+.learning-timeline {
+    border-left: 2px solid var(--accent);
+    margin-left: 0.5rem;
+    padding-left: 1.5rem;
+}
+
+.learning-entry {
+    position: relative;
+    padding-bottom: 2.5rem;
+}
+
+.learning-entry:last-child {
+    padding-bottom: 0;
+}
+
+.learning-entry::before {
+    content: "";
+    position: absolute;
+    top: 0.4rem;
+    left: calc(-1.5rem - 7px);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.learning-current::before {
+    background: var(--bg);
+    border: 2px solid var(--accent);
+    box-sizing: border-box;
+    animation: learning-pulse 2s infinite;
+}
+
+@keyframes learning-pulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 var(--accent-bg);
+    }
+
+    50% {
+        box-shadow: 0 0 0 7px var(--accent-bg);
+    }
+}
+
+.learning-year {
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 0.85rem;
+}
+
+.learning-entry h3 {
+    color: var(--text-h);
+    font-size: 1.2rem;
+    margin: 0.5rem 0;
+}
+
+.learning-entry p {
+    font-size: 0.9rem;
+}
+
+/* Tecnologías */
+
+.learning-stack h3 {
+    font-size: 1.5rem;
+    color: var(--text-h);
+    margin: 0 0 1rem;
+}
+
+.stack-row {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+    transition: transform 0.3s ease;
+}
+
+.stack-row:hover {
+    transform: translateX(6px);
+}
+
+.stack-row span {
+    font-family: var(--mono);
+    color: var(--accent);
+    font-size: 0.8rem;
+}
+
+.stack-row p {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .learning {
+        padding: 3rem 2rem;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .learning {
+        padding: 3rem 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .learning-current::before {
+        animation: none;
+    }
+
+    .stack-row {
+        transition: none;
+    }
+}

@@ -1,0 +1,118 @@
+.about {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 4rem;
+    padding: 5rem 3rem;
+    border-top: 1px solid var(--border);
+    text-align: left;
+}
+
+.about h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+    margin-bottom: 2rem;
+}
+
+.about-slash {
+    color: var(--accent);
+    font-family: var(--mono);
+}
+
+.about-content p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.about-dream {
+    position: relative;
+    padding: 1.5rem;
+    color: var(--accent);
+    transform: rotate(-4deg);
+}
+
+.about-dream p {
+    font-family: "Segoe Print", cursive;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+    line-height: 1.7;
+}
+
+.about-dream::after {
+    content: "";
+    display: block;
+    width: 75%;
+    height: 12px;
+    margin: 1rem auto 0;
+    border-top: 3px solid var(--accent);
+    border-radius: 50%;
+    transform: rotate(-3deg);
+}
+
+@media (max-width: 850px) {
+    .about {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 3rem 2rem;
+    }
+
+    .about-dream {
+        max-width: 450px;
+        margin: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .about {
+        padding: 3rem 1.5rem;
+    }
+}
+.about-photo {
+    position: relative;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: clamp(150px, 19vw, 210px);
+    aspect-ratio: 1;
+    margin-top: -15px;
+    animation: float-photo 6s ease-in-out infinite;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: left center;
+    border-radius: 50%;
+}
+
+.about-photo::after {
+    content: "";
+    position: absolute;
+    inset: -9px;
+    border: 3px solid var(--accent);
+    border-top-color: transparent;
+    border-radius: 48% 52% 46% 54%;
+    transform: rotate(-20deg);
+    pointer-events: none;
+}
+
+@keyframes float-photo {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(2deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-photo {
+        animation: none;
+    }
+}
